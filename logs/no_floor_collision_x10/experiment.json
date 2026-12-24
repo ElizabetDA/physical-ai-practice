@@ -1,0 +1,17 @@
+{
+  "exp_name": "no_floor_collision_x10",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 2.5,
+    "robot_target_qpos": 0.3
+  },
+  "learning_rate": 0.001,
+  "gpu": "Tesla T4",
+  "elapsed_seconds": 4492.443833112717,
+  "final_mean_reward": 1024.27783203125,
+  "final_mean_reward_step": 999
+}

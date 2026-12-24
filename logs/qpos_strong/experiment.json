@@ -1,0 +1,17 @@
+{
+  "exp_name": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 30.0
+  },
+  "learning_rate": 0.001,
+  "gpu": "Tesla T4",
+  "elapsed_seconds": 3851.8391256332397,
+  "final_mean_reward": 4538.10693359375,
+  "final_mean_reward_step": 999
+}
